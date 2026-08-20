@@ -1,0 +1,13 @@
+ # 1 falhas de sintaxe ou execução:
+    Linha 55, Falta ; em $stmt->bind_param("ssi", $nome, $email, $id)
+## 2 falhas de sintaxe ou execução:
+    linha 64 Falta ';' em $resultado = $conn->query($sql).
+## 3 falhas de sintaxe ou execução:
+    O código chama $conn->prepare() e $conn->query() sem verificar se retorna 'false'.
+## 1 falha de segurança:
+    Exibição de $usuario['nome'] e $usuario['email'] sem htmlspecialchars()
+## 1 funcionalidade que precisa ser analisada e validada:
+    O PHP tem o bloco if (isset($_POST['editar'])) nas linhas 46-60, mas na interface HTML (linhas 68-141) existe apenas o formulário de cadastro e o botão de exclusão.  
+
+## Utilização de Prepared Statements que deverá ser compreendida durante a análise:
+    O uso de prepare(), bind_param() (s para string, i para inteiro) e execute() para separar o código SQL dos dados digitados.
