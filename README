@@ -11,3 +11,11 @@
 
 ## Utilização de Prepared Statements que deverá ser compreendida durante a análise:
     O uso de prepare(), bind_param() (s para string, i para inteiro) e execute() para separar o código SQL dos dados digitados.
+
+----Segunda parte
+# 1 falhas de sintaxe ou execução:
+## 2 falhas de sintaxe ou execução:
+## 3 falhas de sintaxe ou execução:
+## 1 falha de segurança:
+## 1 funcionalidade que precisa ser analisada e validada:
+## Utilização de Prepared Statements que deverá ser compreendida durante a análise:
